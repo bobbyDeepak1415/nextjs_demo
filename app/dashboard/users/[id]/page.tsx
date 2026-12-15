@@ -1,15 +1,18 @@
 import React from 'react'
 
+type UserDetails={
+    params:Promise<{id:string}>
+}
 
+const UserDetails = async({params}:UserDetails) => {
 
-const UserDetails = async({params}:{params:Promise<{id:string}>}) => {
-
-const {id}=await params
-
+    const {id}=await params
 
   return (
     <div>
-      user details {id}
+
+        Details of User #{id}
+      
     </div>
   )
 }

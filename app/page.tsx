@@ -10,7 +10,7 @@ export default function Home() {
     <main>
       <div>
 
-      Hello
+      Home Page
       </div>
       <Hello/>
     </main>
