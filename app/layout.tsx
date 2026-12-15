@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Link from "next/link";
+import { Suspense } from "react";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -32,8 +33,16 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Link href='/about'>About</Link>
           <Link href='/dashboard/users'>Users</Link>
         </nav>
+        <Suspense fallback={<p>Loading...</p>}>
+
+        
+
         {children}
+      
+        </Suspense>
+        <p className="bottom-5 m-auto fixed text-center">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptates, eius.</p>
         </div>
+
         
         </body>
     </html>
