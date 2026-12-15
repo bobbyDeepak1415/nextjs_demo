@@ -1,7 +1,6 @@
 
 
-import Hello from './components/Hello'
-import Hello2 from './components/Hello2';
+import Hello from '@/components/Hello'
 
 export default function Home() {
 
@@ -14,7 +13,6 @@ export default function Home() {
       Hello
       </div>
       <Hello/>
-      <Hello2/>
     </main>
   );
 }
