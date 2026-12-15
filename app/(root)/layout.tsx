@@ -7,7 +7,7 @@ const layout = ({children}:{children:React.ReactNode}) => {
 <nav className="text-3xl flex gap-5 m-2 p-1">
           <Link href='/'>Home</Link>
           <Link href='/about'>About</Link>
-          <Link href='/dashboard/users'>Users</Link>
+          <Link href='/users'>Users</Link>
         </nav>
  
         {children}

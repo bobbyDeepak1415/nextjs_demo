@@ -1,18 +1,11 @@
+import React from 'react'
 
-
-import Hello from '@/components/Hello'
-
-export default function Home() {
-
-  console.log("server")
-
+const page = () => {
   return (
-    <main>
-      <div>
-
-      Home Page
-      </div>
-      <Hello/>
-    </main>
-  );
+    <div>
+      About page
+    </div>
+  )
 }
+
+export default page
