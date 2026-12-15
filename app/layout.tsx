@@ -27,12 +27,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col">
         <div>
-
-        <nav className="text-3xl flex gap-5 m-2 p-1">
-          <Link href='/'>Home</Link>
-          <Link href='/about'>About</Link>
-          <Link href='/dashboard/users'>Users</Link>
-        </nav>
+       
         <Suspense fallback={<p>Loading...</p>}>
 
         
@@ -40,10 +35,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         {children}
       
         </Suspense>
-        <p className="bottom-5 m-auto fixed text-center">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptates, eius.</p>
-        </div>
-
         
+        </div>
         </body>
     </html>
   );
