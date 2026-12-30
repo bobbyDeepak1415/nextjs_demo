@@ -35,7 +35,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         {children}
       
         </Suspense>
-        
         </div>
         </body>
     </html>
