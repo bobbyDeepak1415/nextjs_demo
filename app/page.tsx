@@ -3,7 +3,7 @@ import Hello from '@/components/Hello'
 const Home = () => {
   return (
     <div>
-      This is the home page
+      This is the Home page
       <Hello/>
     </div>
   )

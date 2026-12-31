@@ -3,9 +3,11 @@ import React from 'react'
 const About = () => {
   return (
     <div>
-      This is the about page
+      
+      About Page
     </div>
   )
 }
 
 export default About
+
