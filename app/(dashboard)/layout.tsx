@@ -1,7 +1,7 @@
 import React from 'react'
 import Navbar from '@/components/Navbar'
 
-const DashboardLaout = ({children}:{children:React.ReactNode}) => {
+const layout = ({children}:{children:React.ReactNode}) => {
   return (
     <div>
         <Navbar/>
@@ -10,4 +10,4 @@ const DashboardLaout = ({children}:{children:React.ReactNode}) => {
   )
 }
 
-export default DashboardLaout
+export default layout
