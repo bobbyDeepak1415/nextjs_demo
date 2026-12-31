@@ -20,7 +20,7 @@ const Users = () => {
 <ul>
 
 {users.map((user)=>(
-    <li key={user.id}><Link href={`/users/${user.id}/${user.name}`}>{user.name}</Link></li>
+    <li key={user.id}><Link href={`/users/${user.id}`}>{user.name}</Link></li>
 ))}
 </ul>
 
