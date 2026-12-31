@@ -31,7 +31,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
        <nav className=" flex gap-4 text-4xl m-3">
         <Link href='/'>Home</Link>
         <Link href='/about'>About</Link>
-        <Link href='/create'>Create</Link>
+        <Link href='/users'>Users</Link>
        </nav>
 
         
