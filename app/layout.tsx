@@ -28,13 +28,16 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full flex flex-col">
         <div>
        
-        <Suspense fallback={<p>Loading...</p>}>
+       <nav className=" flex gap-4 text-4xl m-3">
+        <Link href='/'>Home</Link>
+        <Link href='/about'>About</Link>
+        <Link href='/create'>Create</Link>
+       </nav>
 
         
 
         {children}
       
-        </Suspense>
         </div>
         </body>
     </html>
